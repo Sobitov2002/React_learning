@@ -14,3 +14,5 @@ export const usePost = () => {
         staleTime: 1000*60
     })
 }
+
+
