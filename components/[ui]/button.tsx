@@ -2,29 +2,28 @@ import { cn } from "@/lib/utils";
 import { ReactNode } from "react";
 
 interface ButtonProps {
-  label: ReactNode |string;
+  label: string | ReactNode;
   secondary?: boolean;
   fullWidth?: boolean;
   large?: boolean;
-  disable?: boolean;
+  disabled?: boolean;
   outline?: boolean;
   type?: "button" | "submit";
   onClick?: () => void;
 }
-
-const Button = ({
+const ButtonLabel = ({
   label,
   secondary,
   fullWidth,
   large,
-  disable,
   outline,
-  type = "button",
+  disabled,
+  type,
   onClick,
 }: ButtonProps) => {
   return (
     <button
-      disabled={disable}
+      disabled={disabled}
       onClick={onClick}
       type={type}
       className={cn(
@@ -36,10 +35,8 @@ const Button = ({
           ? "bg-transparent border-slate-600 text-sky-500 hover:bg-slate-800/40"
           : ""
       )}
-    >
-      {label}
-    </button>
+    >{label}</button>
   );
 };
 
-export default Button;
+export default ButtonLabel;

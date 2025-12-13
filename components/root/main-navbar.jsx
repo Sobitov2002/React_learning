@@ -1,5 +1,8 @@
 import React from "react"
 import Image from "next/image";
+import Link from "next/link";
+import ButtonLabel from "../[ui]/button";
+import { X } from "lucide-react";
 
 const MainNavbar = () => {
   return (
@@ -8,34 +11,18 @@ const MainNavbar = () => {
         <div className="flex items-center  space-x-2 ">
           <Image
             src="/Logo.svg"
-             alt="Nav logo"
+            alt="Nav logo"
             height={100}
             width={150}
             className="object-cover"
           />
         </div>
-        <ul className="hidden md:flex items-center space-x-8 text-gray-400">
-          <li>
-            <p>Home</p>
-          </li>
-          <li>
-            <p>About</p>
-          </li>
-          <li>
-            <p>Properties</p>
-          </li>
-          <li>
-            <p>Agents</p>
-          </li>
-          <li>
-            <p>Blog</p>
-          </li>
-        </ul>
-        <div>
-          <button className="bg-zinc-50 p-[16px] text-black font-bold rounded-lg">
-            Get started
-          </button>
+        <div className="flex justify-between gap-4">
+          <Link href={"/"} >
+            <p className="text-gray-400">Home</p>
+          </Link>
         </div>
+          <ButtonLabel secondary label="Get started" />
       </div>
     </nav>
   );

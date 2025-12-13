@@ -1,12 +1,13 @@
 import React from "react";
 import Image from "next/image";
+import { ArrowUpFromLine } from "lucide-react";
 const Banner = () => {
   return (
     <div>
       <div className=" px-8 py-4 bg-[#070707] w-full ">
         <div className="container mx-auto text-white">
-          <div className="items-center flex justify-between gap-5">
-            <div className=" text-[90px] font-bold">
+          <div className="items-center grid lg:grid-cols-2 md:grid-cols-1 gap-x-10">
+            <div className="lg:text-[90px] md:text-[40px] font-bold">
               <h1>
                 The Best Place To Find Your
                 <span className="text-[#F15A29]"> Dream House</span>
@@ -48,7 +49,7 @@ const Banner = () => {
               </div>
             </div>
           </div>
-          <div className="mt-[60px]">
+          <div className="mt-[60px] relative">
             <Image
               src="/Rectangle3.svg"
               alt="Home"
@@ -56,20 +57,23 @@ const Banner = () => {
               height={465}
               className="w-full  rounded-[10px] object-cover"
             />
-            <div className="bg-white/90 backdrop-blur-sm flex items-center gap-2 px-4 w-[654px]  rounded-[10px] shadow-lg">
+            <div className="grid grid-cols-2 absolute -bottom-10">
+            <div className="bg-white/90 flex justify-between backdrop-blur-sm flex items-center gap-2 pl-4   rounded-[10px] shadow-lg">
               <input
                 type="search"
                 placeholder="Search by location..."
-                className="bg-transparent text-[20px] outline-none border-none text-gray-800 placeholder-gray-500 py-[34px] pl-[13px] pr-[197px]"
+                className="bg-transparent text-[20px] outline-none border-none text-gray-800 placeholder-gray-500 "
               />
-              <button className="text-[20px] bg-[#F15A29] border px-[38px] py-[26px] rounded-[10px]  hover:bg-green-700 transition">
+               <ArrowUpFromLine className="text-black"/>
+              <button className="text-[20px] bg-[#F15A29] border px-[18px] py-[16px] rounded-[10px]  hover:bg-green-700 transition">
                 Search Now
               </button>
+            </div>
             </div>
           </div>
         </div>
       </div>
-      <div className="bg-[#FFFFFF]">
+      <div className="bg-[#FFFFFF] pt-4">
         <div className="container mx-auto  py-[125px] flex flex-auto  gap-[64px]  ">
           <h1 className="font-semibold text-[#070707] text-[32px] pr-[172px]">Trusted by</h1>
           <Image
